@@ -1,0 +1,8 @@
+test.robot:4:12:4:30 [W] VAR15 Variable '${config}' is accessed with both item access and extended variable syntax
+test.robot:21:12:21:29 [W] VAR15 Variable '${SETTINGS}' is accessed with both item access and extended variable syntax
+test.robot:32:12:32:25 [W] VAR15 Variable '${alpha}' is accessed with both item access and extended variable syntax
+test.robot:32:17:32:30 [W] VAR15 Variable '${beta}' is accessed with both item access and extended variable syntax
+test.robot:36:5:36:21 [W] VAR15 Variable '${assigned}' is accessed with both item access and extended variable syntax
+test.robot:41:12:41:24 [W] VAR15 Variable '${data}' is accessed with both item access and extended variable syntax
+
+Found 6 issues.
